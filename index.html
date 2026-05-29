@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonia Piękna - Naturalny Lifting Twarzy 3D PRO® Cieszyn</title>
+    
+    <!-- Google Fonts: Sora & Maven Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;700;900&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind Configuration for custom fonts and colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sora: ['Sora', 'sans-serif'],
+                        maven: ['Maven Pro', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            light: '#FDF6E2',
+                            medium: '#F3E5AB',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA820A',
+                        },
+                        glass: {
+                            bg: 'rgba(255, 255, 255, 0.75)',
+                            border: 'rgba(212, 175, 55, 0.25)',
+                            glow: 'rgba(212, 175, 55, 0.1)',
+                        },
+                        emeraldDeep: '#064e3b',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Glassmorphism custom styling for Light Theme */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            box-shadow: 0 8px 32px 0 rgba(170, 130, 10, 0.05);
+        }
+        
+        .glass-card-accent {
+            background: linear-gradient(135deg, rgba(255, 253, 247, 0.95) 0%, rgba(243, 229, 171, 0.25) 100%);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 10px 35px -5px rgba(170, 130, 10, 0.08);
+        }
+
+        /* Ambient glow effects in Warm Gold tones */
+        .glow-bg {
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+            filter: blur(50px);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Hide scrollbar for carousel */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Infinite carousel animation */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-scroll {
+            display: flex;
+            width: max-content;
+            animation: scroll 45s linear infinite;
+        }
+        .animate-scroll:hover {
+            animation-play-state: paused;
+        }
+
+        /* Scratch Card Canvas Styles */
+        #scratch-container {
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            height: 150px;
+            margin: 0 auto;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        #scratch-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            cursor: pointer;
+            z-index: 10;
+            border-radius: 12px;
+            touch-action: none;
+        }
+        .scratch-prize {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #FFFDF9 0%, #F5EEDC 100%);
+            border: 2px dashed #D4AF37;
+            border-radius: 12px;
+            z-index: 1;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2909743546041466');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2909743546041466&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body class="bg-[#FCFAF6] text-slate-800 font-maven overflow-x-hidden antialiased">
+
+    <!-- HERO / ABOVE THE FOLD (100% VH) -->
+    <section class="relative min-h-screen flex flex-col justify-between overflow-hidden px-4 py-6 md:py-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white via-[#FCFAF5] to-[#F5EEDC]">
+        
+        <!-- Ambient Glowing Backgrounds -->
+        <div class="glow-bg top-[-50px] right-[-50px]"></div>
+        <div class="glow-bg bottom-[10%] left-[-100px]"></div>
+
+        <!-- Top Header Navigation / Logo -->
+        <header class="relative z-10 w-full max-w-lg mx-auto flex items-center justify-between glass-card p-3 rounded-2xl border-white/80">
+            <div class="flex items-center gap-3">
+                <!-- Messenger style active avatar -->
+                <div class="relative">
+                    <img src="https://i.imgur.com/vJkni7f.jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150&h=150'" alt="Manuela Zeman" class="w-11 h-11 rounded-full object-cover border-2 border-gold shadow-md">
+                    <span class="absolute bottom-0 right-0 block h-3.5 w-3.5 rounded-full bg-emerald-500 ring-2 ring-white animate-pulse"></span>
+                </div>
+                <div>
+                    <h1 class="font-sora font-bold text-xs tracking-widest text-gold-dark text-left">HARMONIA PIĘKNA</h1>
+                    <p class="text-[10px] text-slate-500 font-medium tracking-wide">Manuela Zeman • Salon Cieszyn</p>
+                </div>
+            </div>
+            <a href="#kontakt" class="text-[11px] font-sora font-semibold bg-gold text-slate-950 px-3.5 py-1.5 rounded-full hover:bg-gold-dark hover:text-white transition duration-300 shadow-lg shadow-gold/25">ZAPISZ SIĘ</a>
+        </header>
+
+        <!-- Main Hero Body -->
+        <main class="relative z-10 w-full max-w-lg mx-auto flex-grow flex flex-col justify-center my-6 text-center">
+            
+            <div class="inline-block mx-auto mb-3">
+                <span class="font-sora font-extrabold text-[11px] tracking-wider bg-gold/15 text-gold-dark border border-gold/40 px-3.5 py-1.5 rounded-full uppercase">
+                    ZŁOTE RĘCE W CIESZYNIE
+                </span>
+            </div>
+
+            <h2 class="font-sora font-bold text-2xl md:text-3xl lg:text-4xl leading-snug tracking-tight mb-4 text-slate-900">
+                ✨Odmładzają twarze Kobiet <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-dark to-gold font-extrabold">nawet o 5-10 lat</span>✨
+            </h2>
+
+            <div class="my-5 py-4 px-2 glass-card rounded-2xl relative overflow-hidden border-gold/30">
+                <div class="absolute inset-0 bg-gradient-to-r from-gold/5 via-transparent to-gold-light/20"></div>
+                <p class="text-xs uppercase font-sora tracking-widest text-slate-500">Autorski Zabieg</p>
+                <p class="font-sora font-black text-2xl md:text-3xl text-slate-900 tracking-normal mt-1 leading-none">
+                    NATURALNY LIFTING <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-dark to-gold">TWARZY 3D PRO®</span>
+                </p>
+            </div>
+
+            <!-- Badges -->
+            <div class="grid grid-cols-3 gap-1.5 max-w-sm mx-auto mb-6">
+                <div class="glass-card py-2 px-1 rounded-xl border-red-200 bg-red-50/60 flex flex-col justify-center items-center">
+                    <span class="text-[10px] md:text-[11px] font-bold text-red-600 font-sora uppercase">❌ BEZ BOTOKSU</span>
+                </div>
+                <div class="glass-card py-2 px-1 rounded-xl border-red-200 bg-red-50/60 flex flex-col justify-center items-center">
+                    <span class="text-[10px] md:text-[11px] font-bold text-red-600 font-sora uppercase">❌ BEZ INWAZYJNOŚCI</span>
+                </div>
+                <div class="glass-card py-2 px-1 rounded-xl border-red-200 bg-red-50/60 flex flex-col justify-center items-center">
+                    <span class="text-[10px] md:text-[11px] font-bold text-red-600 font-sora uppercase">❌ BEZ SKALPELA</span>
+                </div>
+            </div>
+
+            <!-- Hook text -->
+            <p class="text-sm italic text-slate-600 font-light max-w-xs mx-auto mb-6 leading-relaxed">
+                "Za każdą twarzą kryje się opowieść… <br>Jaką opowieść skrywa Twoja?"
+            </p>
+
+            <!-- Main CTA Button -->
+            <div class="px-2">
+                <a href="#oferta" class="relative group inline-flex items-center justify-center w-full py-4 px-8 font-sora font-extrabold text-sm tracking-wide text-slate-950 bg-gradient-to-r from-gold via-yellow-400 to-gold rounded-2xl shadow-xl shadow-gold/30 transform active:scale-95 transition-all duration-200 overflow-hidden">
+                    <span class="absolute right-0 w-8 h-32 -mt-12 transition-all duration-1000 transform translate-x-12 bg-white opacity-30 rotate-12 group-hover:-translate-x-40 ease"></span>
+                    ODBIERZ LIMITOWANĄ PROMOCJĘ
+                    <i class="fa-solid fa-chevron-right ml-2 text-xs animate-bounce-horizontal"></i>
+                </a>
+            </div>
+        </main>
+
+        <!-- Footer indicator / Scroll down -->
+        <footer class="relative z-10 w-full text-center">
+            <a href="#social-proof" class="inline-flex flex-col items-center gap-1 text-[10px] tracking-widest text-slate-400 uppercase font-sora">
+                <span>Zobacz efekty metamorfoz</span>
+                <i class="fa-solid fa-chevron-down animate-bounce text-gold"></i>
+            </a>
+        </footer>
+    </section>
+
+    <!-- SOCIAL PROOF SECTION (Instagram trust widget) -->
+    <section id="social-proof" class="relative py-16 px-4 bg-[#F9F6F0] border-y border-gold/10">
+        <div class="glow-bg top-10 left-1/2 -translate-x-1/2"></div>
+        
+        <div class="relative z-10 max-w-lg mx-auto">
+            <h3 class="font-sora font-bold text-lg md:text-xl text-center mb-8 text-slate-900">
+                Pomogliśmy ponad <span class="text-gold-dark font-extrabold border-b-2 border-gold/30">190+ Kobietom</span> z Cieszyna i okolic odmłodzić swoją twarz w naturalny sposób 👇
+            </h3>
+
+            <!-- Grid of profile pics -->
+            <div class="flex flex-wrap justify-center items-center gap-3 mb-10">
+                <!-- User 1 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/0TfN0lO.jpg" onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 2 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/10oqnhg.jpg" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 3 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/IVFPXRn.jpg" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 4 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/mLd6pfC.jpg" onerror="this.src='https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 5 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/xCAqDdT.jpg" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 6 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/yzlWihj.jpg" onerror="this.src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 7 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/l043q7p.jpg" onerror="this.src='https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+                <!-- User 8 -->
+                <div class="relative p-[2px] rounded-full bg-gradient-to-tr from-yellow-500 to-pink-500">
+                    <div class="bg-[#F9F6F0] p-[2px] rounded-full">
+                        <img src="https://i.imgur.com/YDfNdQF.jpg" onerror="this.src='https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&q=80&w=100&h=100'" alt="Opinia klientki" class="w-12 h-12 rounded-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metamorphosis Header -->
+            <div class="text-center mb-6">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-2">Prawdziwe Rezultaty</span>
+                <h4 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900">Efekty metamorfozy moich klientek 👇</h4>
+                <p class="text-xs text-slate-500 mt-2 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-hand-pointer animate-pulse text-gold"></i>
+                    Przesuń w lewo aby zobaczyć wszystkie efekty
+                </p>
+            </div>
+
+            <!-- CAROUSEL (Metamorphoses) -->
+            <div class="relative">
+                <div id="metamorphosis-carousel" class="flex gap-4 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory px-4 py-2">
+                    <!-- Client 1 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/2yaYl7R.jpg" onerror="this.src='https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&q=80&w=400'" alt="Alicja 43 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Alicja, 43 lata</span>
+                            <p class="text-xs text-slate-600 mt-1">Wyraźna korekta owalu, spłycenie bruzdy wargowej i uniesienie policzków.</p>
+                        </div>
+                    </div>
+                    <!-- Client 2 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/nhyuTD4.jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=400'" alt="Klaudia 48 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Klaudia, 48 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Odmłodzenie spojrzenia, ujędrnienie cery i redukcja zmarszczek wokół oczu.</p>
+                        </div>
+                    </div>
+                    <!-- Client 3 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/qxTk53O.jpg" onerror="this.src='https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=400'" alt="Ewa 58 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Ewa, 58 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Wyraźna poprawa elastyczności skóry, zminimalizowanie "chomiczków".</p>
+                        </div>
+                    </div>
+                    <!-- Client 4 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/PuGjI1F.jpg" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400'" alt="Eliza 45 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Eliza, 45 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Złagodzenie rysów twarzy, głęboki lifting powięziowy i redukcja obrzęków.</p>
+                        </div>
+                    </div>
+                    <!-- Client 5 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/TnHZpm7.jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400'" alt="Maria 62 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Maria, 62 lata</span>
+                            <p class="text-xs text-slate-600 mt-1">Pełna rekonstrukcja 3D - wygładzenie głębokich bruzd i czoła.</p>
+                        </div>
+                    </div>
+                    <!-- Client 6 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/b2lonmx.jpg" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400'" alt="Iwona 67 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Iwona, 67 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Niesamowite spłycenie zmarszczek wokół ust i pełne rozświetlenie dojrzałej skóry.</p>
+                        </div>
+                    </div>
+                    <!-- Client 7 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/OBoaWw5.jpg" onerror="this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400'" alt="Iza 54 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Iza, 54 lata</span>
+                            <p class="text-xs text-slate-600 mt-1">Uwolnienie napięć mięśniowych, poprawa linii żuchwy oraz uniesienie kącików ust.</p>
+                        </div>
+                    </div>
+                    <!-- Client 8 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/gB4ASeq.jpg" onerror="this.src='https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=400'" alt="Ewelina 57 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Ewelina, 57 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Głęboka przebudowa kolagenowa, uelastycznienie skóry i zdrowy koloryt.</p>
+                        </div>
+                    </div>
+                    <!-- Client 9 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/sHg6nXw.jpg" onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400'" alt="Angelika 34 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Angelika, 34 lata</span>
+                            <p class="text-xs text-slate-600 mt-1">Profilaktyka starzenia i natychmiastowy, bankietowy efekt liftingu "Glow".</p>
+                        </div>
+                    </div>
+                    <!-- Client 10 -->
+                    <div class="min-w-[270px] w-[270px] snap-center glass-card p-3 rounded-2xl flex flex-col justify-between bg-white/90">
+                        <div class="relative rounded-xl overflow-hidden mb-3 aspect-[4/5] bg-slate-100">
+                            <img src="https://i.imgur.com/3LDdbOJ.jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=400'" alt="Basia 60 lat" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <span class="font-sora font-bold text-sm text-gold-dark">Basia, 60 lat</span>
+                            <p class="text-xs text-slate-600 mt-1">Spłycenie głębokich bruzd nosowo-wargowych oraz likwidacja obrzęków limfatycznych.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls (Mobile friendly) -->
+                <div class="flex justify-center gap-4 mt-6">
+                    <button onclick="scrollCarousel(-286)" class="w-10 h-10 rounded-full glass-card flex justify-center items-center text-gold-dark hover:bg-gold hover:text-slate-950 transition active:scale-90 bg-white/80">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <button onclick="scrollCarousel(286)" class="w-10 h-10 rounded-full glass-card flex justify-center items-center text-gold-dark hover:bg-gold hover:text-slate-950 transition active:scale-90 bg-white/80">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- BIO / MOTIVATION -->
+            <div class="mt-16 glass-card-accent p-6 rounded-3xl text-center relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-gold/10 rounded-full blur-2xl"></div>
+                
+                <h5 class="font-sora font-bold text-lg text-slate-900 mb-3">Odkryj Swoje Piękno Naturalnie</h5>
+                <p class="text-sm text-slate-700 leading-relaxed italic mb-4">
+                    "Nazywam się Manuela Zeman i pomogłam już setkom Kobiet w Cieszynie i okolicach odkryć swoje piękno, co jest moją największą motywacją."
+                </p>
+                <div class="w-16 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AUTOMATIC REVIEWS SCROLLER (20 Reviews) -->
+    <section class="py-12 bg-[#FAF5E6] overflow-hidden border-b border-gold/10">
+        <div class="max-w-lg mx-auto px-4 mb-6 text-center">
+            <h4 class="font-sora font-bold text-lg text-slate-900">Zobacz co piszą moje klientki:</h4>
+            <p class="text-xs text-slate-500 mt-1">Ponad 190 zadowolonych mieszkanek Cieszyna i okolic</p>
+        </div>
+
+        <!-- Marquee container -->
+        <div class="relative w-full overflow-hidden flex flex-col gap-4">
+            
+            <!-- Row 1: Left moving -->
+            <div class="flex overflow-hidden">
+                <div class="animate-scroll gap-4 py-2">
+                    <!-- Review 1 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Niesamowity efekt! Moja bruzda nosowo-wargowa po prostu zniknęła. Twarz wygląda na wypoczętą i młodszą o 5 lat. Manuela to czarodziejka!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Anna, Cieszyn Śródmieście</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Korekta bruzd</span>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Zabieg 3D PRO zredukował zmarszczki na moim czole lepiej niż jakiekolwiek drogie kremy. Skóra stała się niesamowicie napięta."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Marta, Skoczów</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Wygładzenie czoła</span>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Zniknęły moje uciążliwe 'chomiczki', a owal twarzy odzyskał piękną linię. Moje samopoczucie po sesji u Manueli jest cudowne!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Helena, Hażlach</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Poprawa owalu</span>
+                        </div>
+                    </div>
+                    <!-- Review 4 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Długo walczyłam ze stresem, który malował się na mojej twarzy. Masaż u Manueli to był głęboki relaks i uwalniający 'przyjemny ból'."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Magdalena, Cieszyn Bobrek</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Redukcja stresu</span>
+                        </div>
+                    </div>
+                    <!-- Review 5 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Efekt bankietowy po prostu zwalił mnie z nóg przed weselem córki. Skóra promieniała przez cały tydzień, każdy pytał co robiłam z twarzą."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Danuta, Bażanowice</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Efekt bankietowy</span>
+                        </div>
+                    </div>
+                    <!-- Review 6 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Wspaniałe, luksusowe warunki i pełen profesjonalizm. Zmarszczki wokół moich oczu są widocznie wygładzone i spłycone."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Katarzyna, Gumna</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Zmarszczki wokół oczu</span>
+                        </div>
+                    </div>
+                    <!-- Review 7 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Niesamowicie miły dotyk i ogromna wiedza. Terapia manualna 3D PRO to zupełnie inna liga niż zwykły masaż twarzy Kobido."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Elżbieta, Cieszyn Liburnia</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Lifting 3D</span>
+                        </div>
+                    </div>
+                    <!-- Review 8 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Brak obrzęków i zastojów limfatycznych już po pierwszej wizycie! Moja twarz stała się lekka, a skóra oddycha jak nigdy wcześniej."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Barbara, Zamarski</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Detoksykacja</span>
+                        </div>
+                    </div>
+                    <!-- Review 9 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Manuela potrafi zdziałać cuda. Moja skóra odzyskała pełną elastyczność i młodzieńczy blask. Czuję, że komórki produkują nowy kolagen!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Monika, Pogwizdów</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Glow & Kolagen</span>
+                        </div>
+                    </div>
+                    <!-- Review 10 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"W 100% naturalna metoda odmładzania. Bałam się botoksu, a teraz widzę, że nie jest mi w ogóle potrzebny. Cudowne efekty!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Jolanta, Puńców</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Naturalna alternatywa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Right moving -->
+            <div class="flex overflow-hidden">
+                <div class="animate-scroll gap-4 py-2" style="animation-direction: reverse;">
+                    <!-- Review 11 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Wygładzenie czoła przeszło moje najśmielsze oczekiwania. Zmarszczki po prostu wyparowały. To najgłębsza i najskuteczniejsza terapia!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Gabriela, Cieszyn Marklowice</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Rekonstrukcja czoła</span>
+                        </div>
+                    </div>
+                    <!-- Review 12 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Niesamowity lifting podbródka i żuchwy. Twarz ma teraz wyrazisty, młodzieńczy kontur. Serdecznie polecam gabinet Harmonia Piękna!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Patrycja, Dzięgielów</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Lifting żuchwy</span>
+                        </div>
+                    </div>
+                    <!-- Review 13 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Głęboko nawilżona, sprężysta skóra bez uczucia ściągnięcia. To niesamowity rytuał, który odmładza ciało, umysł i duszę."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Grażyna, Ogrodzona</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Nawilżenie</span>
+                        </div>
+                    </div>
+                    <!-- Review 14 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Od lat szukałam czegoś skutecznego. 3D PRO zlikwidował opuchliznę pod oczami i obrzęki limfatyczne. Wyglądam na świeżą i wyspaną!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Justyna, Cieszyn Krasna</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Redukcja opuchlizny</span>
+                        </div>
+                    </div>
+                    <!-- Review 15 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Pani Manuela ma niezwykłe złote ręce. Po masażu odczuwam absolutny relaks i lekkość. A efekty liftingu widać natychmiast."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Wiesława, Cieszyn Pastwiska</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Złote Ręce</span>
+                        </div>
+                    </div>
+                    <!-- Review 16 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Zabieg pobudza produkcję kolagenu od wewnątrz. Moja skóra stała się widocznie grubsza, bardziej jędrna i elastyczna."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Dorota, Skoczów Górny</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Jędrność skóry</span>
+                        </div>
+                    </div>
+                    <!-- Review 17 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Najlepsza inwestycja w siebie. Bez igieł i bez chemii, a efekty są spektakularne. Czuję się niesamowicie zaopiekowana."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Ewa, Hażlach Dolny</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Naturalna regeneracja</span>
+                        </div>
+                    </div>
+                    <!-- Review 18 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Cały mój stres skumulowany w żuchwie po prostu zniknął. Przyjemny ból podczas pracy na mięśniach żwaczach przyniósł gigantyczną ulgę."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Renata, Bażanowice Podlesie</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Rozluźnienie żwaczy</span>
+                        </div>
+                    </div>
+                    <!-- Review 19 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Głęboki lifting powięziowy 3D PRO to absolutny przełom. Twarz odzyskała trójwymiarowość, policzki pięknie się uniosły."</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Lucyna, Zamarski Wieś</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Efekt 3D</span>
+                        </div>
+                    </div>
+                    <!-- Review 20 -->
+                    <div class="w-[280px] glass-card p-4 rounded-2xl flex flex-col justify-between bg-white/95 shadow-md">
+                        <p class="text-xs text-slate-700 italic">"Różnica przed i po jest widoczna gołym okiem. Moja skóra promienieje młodzieńczym blaskiem każdego dnia. Dziękuję Manuelo!"</p>
+                        <div class="flex items-center justify-between mt-3 pt-3 border-t border-gold/10">
+                            <span class="font-sora font-bold text-[11px] text-gold-dark">Sonia, Cieszyn Mała Łąka</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full border border-emerald-100">Metamorfoza</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DESCRIPTION SECTION -->
+    <section class="py-16 px-4 bg-[#FCFAF6] relative overflow-hidden">
+        <div class="glow-bg top-[20%] right-[-100px] !bg-[radial-gradient(circle,_rgba(212,175,55,0.12)_0%,_rgba(255,255,255,0)_70%)]"></div>
+        <div class="max-w-lg mx-auto relative z-10">
+            
+            <div class="text-center mb-10">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-2">Unikalna Technika</span>
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900">Co to jest Naturalny Lifting 3D PRO® Twarzy?</h2>
+            </div>
+
+            <div class="glass-card p-6 rounded-3xl mb-8 relative bg-white/80">
+                <p class="text-sm text-slate-800 leading-relaxed mb-4">
+                    To najskuteczniejsza z technik manualnych terapii twarzy, która koncentruje się na głębokiej pracy z tkankami, mięśniami i powięzią. Często nazywany jest <span class="text-gold-dark font-semibold">„naturalną alternatywą dla botoksu i inwazyjnych zabiegów medycyny estetycznej”</span>.
+                </p>
+                <div class="bg-gold-light/60 border-l-4 border-gold p-4 rounded-r-xl my-4">
+                    <p class="text-xs text-gold-dark font-semibold">
+                        Dodatkowo jest skuteczniejszy od popularnego masażu Kobido aż o 80%!
+                    </p>
+                </div>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    Twórcą masażu jest <strong>dr Sergey Shchurevich (Siergiej Szczurewicz)</strong>, rosyjski chirurg plastyk, który zrezygnował z operacji na rzecz naturalnych metod odmładzania. Jego autorska, intensywna technika (stworzona m.in. w 2011 r.) przynosi spektakularne rezultaty.
+                </p>
+            </div>
+
+            <!-- Highlights -->
+            <div class="grid grid-cols-2 gap-3 mb-10">
+                <div class="glass-card p-4 rounded-2xl flex items-start gap-3 bg-white/80">
+                    <span class="text-gold-dark text-lg mt-0.5">✨</span>
+                    <div>
+                        <h6 class="font-sora font-bold text-xs text-slate-900">Wyraźny lifting</h6>
+                        <p class="text-[11px] text-slate-500 mt-1">Lifting żuchwy i uniesienie owalu</p>
+                    </div>
+                </div>
+                <div class="glass-card p-4 rounded-2xl flex items-start gap-3 bg-white/80">
+                    <span class="text-gold-dark text-lg mt-0.5">✨</span>
+                    <div>
+                        <h6 class="font-sora font-bold text-xs text-slate-900">Redukcja zmarszczek</h6>
+                        <p class="text-[11px] text-slate-500 mt-1">Efekt gładkiego czoła bez botoksu</p>
+                    </div>
+                </div>
+                <div class="glass-card p-4 rounded-2xl flex items-start gap-3 bg-white/80">
+                    <span class="text-gold-dark text-lg mt-0.5">✨</span>
+                    <div>
+                        <h6 class="font-sora font-bold text-xs text-slate-900">Detoks tkanek</h6>
+                        <p class="text-[11px] text-slate-500 mt-1">Likwidacja obrzęków i zastojów limfy</p>
+                    </div>
+                </div>
+                <div class="glass-card p-4 rounded-2xl flex items-start gap-3 bg-white/80">
+                    <span class="text-gold-dark text-lg mt-0.5">✨</span>
+                    <div>
+                        <h6 class="font-sora font-bold text-xs text-slate-900">Odmłodzenie 5-10 lat</h6>
+                        <p class="text-[11px] text-slate-500 mt-1">Trwała metamorfoza od środka</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="px-2 text-center">
+                <a href="#oferta" class="relative group inline-flex items-center justify-center w-full py-4 px-8 font-sora font-extrabold text-sm tracking-wide text-slate-950 bg-gradient-to-r from-gold via-yellow-400 to-gold rounded-2xl shadow-xl shadow-gold/30 transform active:scale-95 transition-all duration-200">
+                    ODBIERZ PROMOCJĘ
+                    <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- STEP BY STEP SECTION -->
+    <section class="py-16 px-4 bg-white border-t border-gold/10 relative">
+        <div class="glow-bg bottom-0 left-[-100px] !bg-[radial-gradient(circle,_rgba(212,175,55,0.1)_0%,_rgba(255,255,255,0)_70%)]"></div>
+        <div class="max-w-lg mx-auto relative z-10">
+            
+            <div class="text-center mb-12">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-2">Przebieg Terapii</span>
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900">Naturalny Lifting 3D PRO® Krok Po Kroku</h2>
+            </div>
+
+            <!-- Timeline/Steps -->
+            <div class="space-y-8 relative before:absolute before:inset-0 before:left-5 before:w-[2px] before:bg-gradient-to-b before:from-gold before:to-gold-light">
+                
+                <!-- Step 1 -->
+                <div class="relative pl-10">
+                    <div class="absolute left-3.5 top-1 w-3.5 h-3.5 rounded-full bg-gold ring-4 ring-white"></div>
+                    <span class="font-sora font-extrabold text-[10px] tracking-wider text-gold-dark uppercase block mb-1">Krok 1</span>
+                    <h4 class="font-sora font-bold text-sm text-slate-900 uppercase">ZAPIS</h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        Zapisujesz się na zabieg poprzez formularz na dole strony. W ciągu maksymalnie kilku godzin specjalistka manualnych terapii <strong>Manuela Zeman</strong> zadzwoni do Ciebie w celu potwierdzenia lub wybrania dogodnego terminu wizyty.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative pl-10">
+                    <div class="absolute left-3.5 top-1 w-3.5 h-3.5 rounded-full bg-gold ring-4 ring-white"></div>
+                    <span class="font-sora font-extrabold text-[10px] tracking-wider text-gold-dark uppercase block mb-1">Krok 2</span>
+                    <h4 class="font-sora font-bold text-sm text-slate-900 uppercase">KONSULTACJA</h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        W umówionym terminie odwiedzasz gabinet – specjalistka przeprowadza z Tobą wywiad odnośnie ewentualnych przeciwwskazań i efektach jakie chcesz uzyskać.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative pl-10">
+                    <div class="absolute left-3.5 top-1 w-3.5 h-3.5 rounded-full bg-gold ring-4 ring-white"></div>
+                    <span class="font-sora font-extrabold text-[10px] tracking-wider text-gold-dark uppercase block mb-1">Krok 3</span>
+                    <h4 class="font-sora font-bold text-sm text-slate-900 uppercase">ZABIEG</h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        Doświadczona terapeutka Manuela Zeman wykonuje autorski masaż mioplastyczny. Zabieg trwa około 1h 30 minut i działa na najgłębsze warstwy mięśni i powięzi.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative pl-10">
+                    <div class="absolute left-3.5 top-1 w-3.5 h-3.5 rounded-full bg-gold ring-4 ring-white"></div>
+                    <span class="font-sora font-extrabold text-[10px] tracking-wider text-gold-dark uppercase block mb-1">Krok 4</span>
+                    <h4 class="font-sora font-bold text-sm text-slate-900 uppercase">Indywidualny Plan</h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        Końcowym etapem jest dopasowanie indywidualnego planu zabiegowego i ćwiczeń domowych (automasaż), dzięki któremu na stałe utrwalimy efekty spektakularnej metamorfozy.
+                    </p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative pl-10">
+                    <div class="absolute left-3.5 top-1 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-white"></div>
+                    <span class="font-sora font-extrabold text-[10px] tracking-wider text-emerald-600 uppercase block mb-1">Krok 5</span>
+                    <h4 class="font-sora font-bold text-sm text-slate-900 uppercase">EFEKTY</h4>
+                    <div class="text-xs text-slate-600 mt-2 space-y-3">
+                        <p class="font-semibold text-emerald-600">Po zabiegu cieszysz się spektakularnymi zmianami:</p>
+                        <ul class="space-y-2 list-none">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Wyraźnie zredukowane zmarszczki już po pierwszym zabiegu.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Skóra staje się gładka, napięta i pełna młodzieńczego blasku.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Widocznie gładsze i sprężyste policzki – koniec z „chomiczkami”!</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Owal twarzy odzyskuje swoją młodą, naturalną linię.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Głęboko nawilżona i odżywiona skóra bez uczucia ściągnięcia.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>Efekt „glow” utrzymuje się przez wiele dni.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-500">✓</span>
+                                <span>4-krotnie zwiększona produkcja kolagenu i regeneracja od środka.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Problem / Solution Callout -->
+            <div class="mt-16 glass-card p-6 rounded-3xl border-red-200 bg-gradient-to-br from-[#FFFDF9] to-red-50/50">
+                <h4 class="font-sora font-bold text-sm text-red-600 uppercase tracking-wider mb-4 text-center">
+                    Próbowałaś już różnych metod, jednak żadna nie pomogła?
+                </h4>
+                <ul class="space-y-3 text-xs text-slate-700 mb-6">
+                    <li class="flex items-start gap-2">
+                        <span class="text-red-500">⚠️</span>
+                        <span>Wydawanie setek złotych na drogie, ale mało skuteczne kosmetyki.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-red-500">⚠️</span>
+                        <span>Tysiące złotych na inwazyjne zabiegi medycyny estetycznej.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-red-500">⚠️</span>
+                        <span>Ryzykowanie zdrowia i sztuczny, przerysowany efekt po botoksie.</span>
+                    </li>
+                </ul>
+                <div class="text-center bg-red-100/70 border border-red-300 py-2.5 px-4 rounded-xl mb-4">
+                    <p class="font-sora font-black text-xs text-red-700 uppercase tracking-widest">NIE WYBIERAJ PONOWNIE DROGI NA SKRÓTY !</p>
+                </div>
+            </div>
+
+            <!-- Empathy Section -->
+            <div class="mt-8 glass-card-accent p-6 rounded-3xl">
+                <h4 class="font-sora font-extrabold text-lg text-gold-dark mb-3 text-center">DOSKONALE CIĘ ROZUMIEM!</h4>
+                <p class="text-xs text-slate-700 text-center mb-4 leading-relaxed">
+                    Moje podopieczne miały te same problemy, a teraz cieszą się efektami i swoją metamorfozą:
+                </p>
+                <ul class="space-y-2 text-xs text-slate-700">
+                    <li class="flex items-center gap-2">
+                        <span class="text-emerald-500">✅</span>
+                        <span>Odmładzają skórę o 5–10 lat</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-emerald-500">✅</span>
+                        <span>Wygładzają zmarszczki (lepiej niż żelazkiem koszule męża 😉)</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-emerald-400">✅</span>
+                        <span>Poprawiają owal twarzy i napięcie skóry</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-emerald-400">✅</span>
+                        <span>Uzyskują efekt promiennego blasku cery i nowe samopoczucie</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OFFER SECTION (With Timer & Scratch card) -->
+    <section id="oferta" class="py-16 px-4 bg-gradient-to-b from-white via-[#FCFAF5] to-[#F5EEDC] relative overflow-hidden border-t border-gold/10">
+        <div class="glow-bg top-[-50px] right-[-50px]"></div>
+        <div class="glow-bg bottom-[-50px] left-[-50px] !bg-[radial-gradient(circle,_rgba(212,175,55,0.1)_0%,_rgba(255,255,255,0)_70%)]"></div>
+        
+        <div class="max-w-lg mx-auto relative z-10 text-center">
+            
+            <div class="mb-8">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-1">Wyjątkowa Oferta</span>
+                <span class="font-sora font-black text-xs bg-gold/15 text-gold-dark border border-gold/40 px-3.5 py-1 rounded-full uppercase">
+                    TYLKO W CIESZYNIE
+                </span>
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900 mt-3">
+                    NATURALNY LIFTING 3D PRO®
+                </h2>
+                <p class="text-xs text-slate-500 mt-1">Pełen Lifting Twarzy + 4-krotny wzrost produkcji kolagenu!</p>
+            </div>
+
+            <!-- Main Offer Card -->
+            <div class="glass-card-accent p-6 rounded-3xl border-gold/45 relative overflow-hidden mb-8 bg-white/95">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#FCFAF5]/50"></div>
+                
+                <div class="relative z-10">
+                    <p class="text-xs text-slate-500 font-medium">Czas trwania wizyty: ok. 1h 30 min (masaż + konsultacja)</p>
+                    
+                    <div class="my-6">
+                        <p class="text-xs text-slate-400 line-through">Cena regularna: 250 zł</p>
+                        <p class="font-sora font-black text-4xl text-gold-dark tracking-tight mt-1">199 zł</p>
+                        <p class="text-[10px] text-slate-500 mt-1">Najniższa cena w ciągu ostatnich 30 dni</p>
+                    </div>
+
+                    <div class="bg-emerald-500/10 border border-emerald-500/20 rounded-2xl py-2 px-4 inline-block mb-4">
+                        <p class="text-xs text-emerald-700 font-bold">
+                            OSZCZĘDZASZ 51 ZŁ (20% RABAT)
+                        </p>
+                    </div>
+
+                    <p class="text-xs text-slate-700 font-semibold max-w-xs mx-auto mb-6">
+                        Oferta ważna tylko dla pierwszych <strong class="text-gold-dark">15 Kobiet</strong>
+                    </p>
+
+                    <!-- TIMER WIDGET -->
+                    <div class="bg-white/90 border border-gold/20 rounded-2xl p-4 max-w-xs mx-auto mb-6 shadow-sm">
+                        <p class="text-[10px] uppercase font-sora tracking-wider text-slate-500 mb-2">Twoja rezerwacja wygasa za:</p>
+                        <div class="flex justify-center items-center gap-2">
+                            <div class="flex flex-col">
+                                <span id="timer-minutes" class="font-sora font-black text-2xl text-gold-dark">24</span>
+                                <span class="text-[8px] text-slate-400 uppercase">Minut</span>
+                            </div>
+                            <span class="font-black text-2xl text-gold-dark -mt-3 animate-pulse">:</span>
+                            <div class="flex flex-col">
+                                <span id="timer-seconds" class="font-sora font-black text-2xl text-gold-dark">00</span>
+                                <span class="text-[8px] text-slate-400 uppercase">Sekund</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live viewers widget -->
+                    <div class="flex items-center justify-center gap-2 text-xs text-emerald-700 mb-6 bg-emerald-500/5 py-2 px-4 rounded-xl border border-emerald-500/20 max-w-xs mx-auto">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        <span>👁 Ofertę przegląda teraz 16 osób</span>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <a href="#kontakt" class="relative group inline-flex items-center justify-center w-full py-4 px-6 font-sora font-extrabold text-sm tracking-wide text-slate-950 bg-gradient-to-r from-gold via-yellow-400 to-gold rounded-2xl shadow-xl shadow-gold/30 transform active:scale-95 transition-all duration-200">
+                        ZAREZERWUJ MIEJSCE JUŻ TERAZ
+                    </a>
+                </div>
+            </div>
+
+            <!-- SCRATCH CARD GIFT WIDGET -->
+            <div class="glass-card p-6 rounded-3xl border-gold/25 max-w-sm mx-auto mb-10 bg-white/90">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-1">🎁 PREZENT DLA CIEBIE 🎁</span>
+                <p class="text-xs text-slate-600 mb-4">Odkryj zdrapkę palcem lub myszką, aby odebrać bonus!</p>
+                
+                <!-- Scratch container -->
+                <div id="scratch-container">
+                    <!-- Underneath Content (Prize) -->
+                    <div class="scratch-prize">
+                        <span class="text-2xl">🎁</span>
+                        <h5 class="font-sora font-bold text-sm text-gold-dark mt-1">Maseczka + Serum w GRATISIE</h5>
+                        <p class="text-[10px] text-slate-500 mt-1">Zostanie dodane do Twojej wizyty 3D PRO®</p>
+                    </div>
+                    <!-- Overlay Canvas to scratch -->
+                    <canvas id="scratch-canvas" width="320" height="150"></canvas>
+                </div>
+                <p class="text-[10px] text-slate-500 mt-3 italic">*Prezent ważny tylko w przypadku zapisu przez poniższy formularz</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section id="kontakt" class="py-16 px-4 bg-[#FCFAF6] relative overflow-hidden border-t border-gold/10">
+        <div class="glow-bg top-10 left-1/2 -translate-x-1/2"></div>
+        <div class="max-w-lg mx-auto relative z-10">
+            
+            <div class="text-center mb-8">
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900 mb-3">
+                    Chcesz ODMŁODZIĆ SWOJĄ TWARZ i nie martwić się procesem starzenia?
+                </h2>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    Wypełnij poniższy krótki formularz podając swoje dane. <br>
+                    <strong>Zadzwonię na podany numer telefonu w ciągu 24 godzin</strong> od otrzymania zgłoszenia.
+                </p>
+            </div>
+
+            <!-- Form Card -->
+            <div class="glass-card p-6 rounded-3xl border-gold/30 relative bg-white/90">
+                
+                <form id="lead-form" class="space-y-5">
+                    
+                    <!-- Name Input -->
+                    <div>
+                        <label class="sr-only">Imię</label>
+                        <input type="text" id="form-name" required
+                            class="w-full bg-[#FCFAF6]/90 text-slate-800 placeholder-slate-400 text-xs rounded-xl p-4 border border-gold/20 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/20 transition duration-300 shadow-inner" 
+                            placeholder="Wpisz swoje Imię">
+                    </div>
+
+                    <!-- Phone Input -->
+                    <div>
+                        <label class="sr-only">Aktualny numer telefonu</label>
+                        <input type="tel" id="form-phone" required
+                            class="w-full bg-[#FCFAF6]/90 text-slate-800 placeholder-slate-400 text-xs rounded-xl p-4 border border-gold/20 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/20 transition duration-300 shadow-inner" 
+                            placeholder="Aktualny numer telefonu (np. 123456789)">
+                    </div>
+
+                    <!-- Email Input -->
+                    <div>
+                        <label class="sr-only">Aktualny e-mail</label>
+                        <input type="email" id="form-email" required
+                            class="w-full bg-[#FCFAF6]/90 text-slate-800 placeholder-slate-400 text-xs rounded-xl p-4 border border-gold/20 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/20 transition duration-300 shadow-inner" 
+                            placeholder="Aktualny adres e-mail">
+                    </div>
+
+                    <!-- Obligatory Consent Checkbox -->
+                    <div class="flex items-start gap-3 pt-2">
+                        <input type="checkbox" id="form-consent" required
+                            class="w-4 h-4 rounded border-gold bg-[#FCFAF6] text-gold-dark focus:ring-gold/20 mt-0.5 cursor-pointer">
+                        <label for="form-consent" class="text-[10px] text-slate-500 leading-relaxed cursor-pointer select-none">
+                            Zgadzam się na przetwarzanie moich danych zgodnie z 
+                            <a href="https://docs.google.com/document/d/1DrH_q7jHOmiBzJt3adUUH_TXojJNXcJprZy5TSoZdc8/edit?usp=sharing" target="_blank" class="text-gold-dark hover:underline font-semibold">polityką prywatności</a>. (Obligatoryjne)
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-2">
+                        <button type="submit" id="submit-btn" class="relative group inline-flex items-center justify-center w-full py-4 px-6 font-sora font-extrabold text-sm tracking-wide text-slate-950 bg-gradient-to-r from-gold via-yellow-400 to-gold rounded-2xl shadow-xl shadow-gold/30 transform active:scale-95 transition-all duration-200">
+                            <span id="btn-text">Zapisz mnie na listę</span>
+                            <span id="btn-spinner" class="hidden"><i class="fa-solid fa-circle-notch animate-spin mr-2"></i>Wysyłanie...</span>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SUCCESS MODAL DIALOG (Thank You Popup) -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm hidden">
+        <div class="glass-card p-6 rounded-3xl border-gold/40 max-w-sm w-full text-center relative overflow-hidden bg-white">
+            <div class="absolute -right-10 -top-10 w-24 h-24 bg-emerald-500/10 rounded-full blur-xl"></div>
+            
+            <span class="text-4xl text-emerald-500 block mb-3">✨</span>
+            <h3 class="font-sora font-extrabold text-lg text-slate-900 mb-2">Dziękuję, Gotowe!</h3>
+            
+            <p class="text-xs text-slate-600 leading-relaxed mb-6">
+                Skontaktuję się z Tobą w ciągu <strong>24h</strong> od wysłania zgłoszenia. <br>
+                Proszę zapisz mój numer tel.: <strong class="text-gold-dark text-sm block my-2">731 530 960</strong> 
+                Do usłyszenia, Manuela! :)
+            </p>
+
+            <button onclick="closeModal()" class="w-full py-2.5 px-4 bg-slate-800 text-white rounded-xl text-xs font-semibold hover:bg-slate-700 transition">
+                Zamknij okno
+            </button>
+        </div>
+    </div>
+
+    <!-- FAQ SECTION (Accordion) -->
+    <section class="py-16 px-4 bg-white relative overflow-hidden border-t border-gold/10">
+        <div class="glow-bg bottom-0 right-[-100px] !bg-[radial-gradient(circle,_rgba(212,175,55,0.06)_0%,_rgba(255,255,255,0)_70%)]"></div>
+        <div class="max-w-lg mx-auto relative z-10">
+            
+            <div class="text-center mb-10">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-1">Odpowiedzi na pytania</span>
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900">Najczęściej Zadawane Pytania (FAQ)</h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>1. DLACZEGO ZABIEG Natural Lifting 3D PRO twarzy JEST TAK WYJĄTKOWY ?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed">
+                            Natural Lifting 3D PRO - to nie jest zwykły masaż relaksacyjny w branży beauty, lecz niemalże „operacja bez skalpela”. Jej wyjątkowość wynika z faktu, że uderza w samą przyczynę starzenia się twarzy, a nie tylko w jego objawy (jak zmarszczki na powierzchni skóry). Metoda odbudowuje tkankę łączną od najgłębszych warstw.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>2. CZY ZABIEG Natural Lifting 3D PRO JEST BOLESNY ?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed space-y-2">
+                            <p>Mioplastyka nie jest relaksującym głaskaniem – to intensywny trening dla Twojej twarzy. </p>
+                            <p><strong>Najbardziej czułe miejsca:</strong> Zazwyczaj okolice żuchwy (gdzie kumuluje się stres), mięśnie żwacze oraz linia brwi.</p>
+                            <p><strong>Uczucie "zakwasów":</strong> W trakcie zabiegu możesz czuć, że Twoje mięśnie pracują bardzo intensywnie, co przez niektórych pacjentów jest opisywane jako "przyjemny ból" uwalniający głębokie napięcie.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>3. CO MOGĘ ROBIĆ PO ZABIEGU ?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed">
+                            Po tak intensywnym zabiegu jak mioplastyka, Twoja twarz potrzebuje czasu na regenerację i "ułożenie się" tkanek. Procesy naprawcze, które zostały uruchomione na poziomie mięśni i powięzi, trwają jeszcze wiele godzin po wyjściu z gabinetu. Zaleca się unikanie ciężkiego wysiłku fizycznego, sauny i solarium w dniu zabiegu oraz picie dużej ilości wody.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>4. KIEDY BĘDĄ PIERWSZE EFEKTY?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed">
+                            To jest najlepsza część – pierwsze efekty zobaczysz w lustrze tuż po zejściu z fotela! Twarz staje się jasna, wypoczęta, a opuchlizna i obrzęki limfatyczne całkowicie schodzą. Na ostateczny, stabilny i „wyrzeźbiony” wygląd tkanki powięziowej trzeba jednak chwilę poczekać, aż mięśnie i skóra przejdą pełną regenerację.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>5. JAK DŁUGO UTRZYMUJĄ SIĘ EFEKTY?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed space-y-2">
+                            <p>Trwałość efektów mioplastyki to kwestia bardzo indywidualna, ponieważ zależy od tego, jak intensywnie na co dzień pracuje Twoja twarz. Można jednak przyjąć pewne ramy czasowe:</p>
+                            <p>Jeśli pójdziesz na pojedynczy Natural Lifting 3D PRO (np. przed ślubem czy bankietem), efekt „bankietowy” – czyli blask, świeżość i uniesienie tkanek – utrzyma się od <strong>3 do 7 dni</strong>.</p>
+                            <p>Jeśli wykonasz zalecaną serię (zazwyczaj 5–10 spotkań w odstępach tygodniowych), efekty są znacznie trwalsze i utrzymują się od <strong>3 do 6 miesięcy</strong>. W tym czasie dochodzi do przebudowy tkanki łącznej i wzmocnienia mięśni, co tworzy naturalne „rusztowanie” dla skóry.</p>
+                            <p>Natural Lifting 3D PRO to proces, a nie jednorazowe wydarzenie. Aby cieszyć się liftingiem przez cały rok, zaleca się masaże podtrzymujące raz na miesiąc lub półtora miesiąca.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>6. JAKIE SĄ PRZECIWWSKAZANIA?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed space-y-2">
+                            <ul class="space-y-1.5 list-disc pl-4">
+                                <li>Infekcje, przeziębienie i stany zapalne organizmu (Bezwzględne przeciwwskazanie)</li>
+                                <li><strong>Zabiegi medycyny estetycznej:</strong>
+                                    <ul class="list-circle pl-4 space-y-1 mt-1">
+                                        <li>Botoks: należy odczekać min. 2–4 tygodnie</li>
+                                        <li>Wypełniacze (kwas hialuronowy): należy odczekać ok. 4–6 tygodni</li>
+                                        <li>Nici liftingujące: odstęp powinien wynosić od 3 do 6 miesięcy</li>
+                                    </ul>
+                                </li>
+                                <li>Ekstrakcja zęba: należy odczekać min. 2 tygodnie</li>
+                                <li>Przerwanie ciągłości skóry, rany, świeże blizny</li>
+                                <li>Ciąża: zazwyczaj pierwszy trymestr jest przeciwwskazaniem. W późniejszych etapach wymagana jest konsultacja.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>7. CZY MOŻNA PŁACIĆ KARTĄ?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed">
+                            Tak, w gabinecie można wygodnie zapłacić kartą płatniczą, telefonem lub tradycyjną gotówką.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="glass-card rounded-2xl overflow-hidden transition-all duration-300 bg-[#FCFAF6]/50">
+                    <button class="faq-toggle w-full px-5 py-4 text-left flex justify-between items-center gap-4 text-xs font-sora font-bold text-slate-800 uppercase tracking-wide hover:text-gold-dark transition">
+                        <span>8. CZY PRZY GABINECIE ZNAJDUJE SIĘ PARKING?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed">
+                            Tak, bezpośrednio przy gabinecie znajduje się dogodny parking dla naszych klientów, dzięki czemu nie musisz się martwić o miejsce dla swojego samochodu.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT ME / FOOTER SECTION -->
+    <section class="py-16 px-4 bg-[#F5EEDC]/40 relative overflow-hidden border-t border-gold/10">
+        <div class="glow-bg top-[-50px] left-[-50px]"></div>
+        <div class="max-w-lg mx-auto relative z-10 text-center">
+            
+            <div class="mb-8">
+                <span class="text-xs font-sora tracking-widest text-gold-dark uppercase font-bold block mb-1">Poznajmy się bliżej</span>
+                <h2 class="font-sora font-extrabold text-xl md:text-2xl text-slate-900">O Mnie & Mojej Pasji</h2>
+            </div>
+
+            <!-- Profile image custom presentation -->
+            <div class="relative w-48 h-48 mx-auto mb-6 rounded-full p-1.5 bg-gradient-to-b from-gold via-gold/40 to-transparent shadow-lg">
+                <div class="w-full h-full rounded-full overflow-hidden bg-[#FCFAF6]">
+                    <img src="https://i.imgur.com/vJkni7f.jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=300&h=300'" alt="Manuela Zeman" class="w-full h-full object-cover">
+                </div>
+                <span class="absolute bottom-4 right-4 block h-5 w-5 rounded-full bg-emerald-500 ring-4 ring-white animate-pulse"></span>
+            </div>
+
+            <!-- BIO Description -->
+            <div class="glass-card p-6 rounded-3xl text-xs text-slate-700 text-left space-y-4 leading-relaxed mb-8 bg-white/95">
+                <p>
+                    Masaż jest moją pasją i sposobem na pracę z energią, głównym celem moich terapii jest to, aby klient wyszedł zaopiekowany, zrelaksowany a jego układ nerwowy wyciszony, a to wszystko przy pięknych efektach wizualnych.
+                </p>
+                <p>
+                    Specjalizuję się w terapii manualnej i urządzeniowej, wykorzystując innowacyjne technologie, które wspierają naturalne procesy regeneracyjne skóry i opóźniają oznaki starzenia. Nieustannie poszerzam swoje kwalifikacje, uczestnicząc w szkoleniach i branżowych konferencjach, aby oferować najskuteczniejsze, a jednocześnie bezpieczne rozwiązania.
+                </p>
+                <p class="font-medium text-gold-dark">
+                    Działam na terenie krainy Cieszyńskiej - prowadząc firmę Harmonia Piękna - Manuela Zeman.
+                </p>
+            </div>
+
+            <!-- Location & Contact Info Block -->
+            <div class="glass-card p-6 rounded-3xl text-left space-y-4 mb-8 bg-white/95">
+                <h4 class="font-sora font-bold text-sm text-slate-900 uppercase tracking-wide">Dane Kontaktowe Salonu:</h4>
+                
+                <div class="flex items-start gap-3 text-xs text-slate-600">
+                    <i class="fa-solid fa-map-location-dot text-gold-dark mt-1"></i>
+                    <div>
+                        <p class="font-semibold text-slate-900">Harmonia Piękna - Manuela Zeman</p>
+                        <p>Szymanowskiego 8/17, Cieszyn</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 text-xs text-slate-600">
+                    <i class="fa-solid fa-phone-volume text-gold-dark"></i>
+                    <a href="tel:+48731530960" class="hover:text-gold-dark transition font-bold text-slate-900">+48 731 530 960</a>
+                </div>
+
+                <div class="flex items-center gap-3 text-xs text-slate-600">
+                    <i class="fa-solid fa-envelope text-gold-dark"></i>
+                    <a href="mailto:flordepiel.manuela@gmail.com" class="hover:text-gold-dark transition text-slate-900">flordepiel.manuela@gmail.com</a>
+                </div>
+
+                <div class="flex items-center gap-3 text-xs text-slate-600 pt-2 border-t border-gold/15">
+                    <i class="fa-brands fa-facebook text-blue-600 text-lg"></i>
+                    <a href="https://www.facebook.com/profile.php?id=61580910186560" target="_blank" class="hover:text-gold-dark transition text-xs font-semibold">Odwiedź nasz profil Facebook</a>
+                </div>
+            </div>
+
+            <!-- Tiny copy footer -->
+            <p class="text-[9px] text-slate-400">
+                &copy; 2026 Harmonia Piękna - Manuela Zeman. Wszelkie prawa zastrzeżone. <br>
+                Projekt i realizacja klasy Premium.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Web Application Logic -->
+    <script>
+        // FAQ Accordion Toggle Logic
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqCard = button.parentElement;
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle active state
+                if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                    content.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                    faqCard.classList.remove('border-gold/30');
+                } else {
+                    // Close other FAQs
+                    document.querySelectorAll('.faq-content').forEach(el => el.style.maxHeight = '0px');
+                    document.querySelectorAll('.faq-toggle i').forEach(el => el.style.transform = 'rotate(0deg)');
+                    document.querySelectorAll('.faq-toggle').forEach(el => el.parentElement.classList.remove('border-gold/30'));
+                    
+                    // Open this FAQ
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                    faqCard.classList.add('border-gold/30');
+                }
+            });
+        });
+
+        // Metamorphosis Carousel Navigation
+        function scrollCarousel(offset) {
+            const carousel = document.getElementById('metamorphosis-carousel');
+            carousel.scrollBy({ left: offset, behavior: 'smooth' });
+        }
+
+        // Timer Logic (24 minutes countdown repeating or counting down to zero)
+        function startTimer() {
+            let totalSeconds = 24 * 60; // 24 minutes in seconds
+            
+            const timerMinutes = document.getElementById('timer-minutes');
+            const timerSeconds = document.getElementById('timer-seconds');
+            
+            const interval = setInterval(() => {
+                if (totalSeconds <= 0) {
+                    totalSeconds = 24 * 60;
+                }
+                
+                totalSeconds--;
+                
+                const minutes = Math.floor(totalSeconds / 60);
+                const seconds = totalSeconds % 60;
+                
+                timerMinutes.textContent = minutes < 10 ? '0' + minutes : minutes;
+                timerSeconds.textContent = seconds < 10 ? '0' + seconds : seconds;
+            }, 1000);
+        }
+
+        // Scratch Card Logic using HTML5 Canvas
+        function initScratchCard() {
+            const canvas = document.getElementById('scratch-canvas');
+            const ctx = canvas.getContext('2d');
+            const container = document.getElementById('scratch-container');
+            
+            let isDrawing = false;
+            
+            // Set canvas size matching the parent container
+            canvas.width = container.offsetWidth;
+            canvas.height = container.offsetHeight;
+
+            // Paint the solid gold metallic covering layer
+            ctx.fillStyle = '#D4AF37'; // Golden covering layer
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Add text overlay to canvas
+            ctx.fillStyle = '#ffffff'; // White text on top of scratch card
+            ctx.font = 'bold 12px Sora';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('ZDRAP TUTAJ PALCEM LUB MYSZKĄ', canvas.width / 2, canvas.height / 2 - 15);
+            
+            ctx.fillStyle = '#FDF6E2';
+            ctx.font = '10px Maven Pro';
+            ctx.fillText('Aby odebrać darmowy upominek 🎁', canvas.width / 2, canvas.height / 2 + 10);
+
+            // Scratching function
+            function scratch(x, y) {
+                ctx.globalCompositeOperation = 'destination-out';
+                ctx.beginPath();
+                ctx.arc(x, y, 22, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // Mouse Events
+            canvas.addEventListener('mousedown', (e) => {
+                isDrawing = true;
+                const rect = canvas.getBoundingClientRect();
+                scratch(e.clientX - rect.left, e.clientY - rect.top);
+            });
+
+            canvas.addEventListener('mousemove', (e) => {
+                if (!isDrawing) return;
+                const rect = canvas.getBoundingClientRect();
+                scratch(e.clientX - rect.left, e.clientY - rect.top);
+            });
+
+            window.addEventListener('mouseup', () => {
+                isDrawing = false;
+            });
+
+            // Touch Events for Mobile compatibility (Crucial)
+            canvas.addEventListener('touchstart', (e) => {
+                isDrawing = true;
+                const rect = canvas.getBoundingClientRect();
+                const touch = e.touches[0];
+                scratch(touch.clientX - rect.left, touch.clientY - rect.top);
+                e.preventDefault();
+            }, { passive: false });
+
+            canvas.addEventListener('touchmove', (e) => {
+                if (!isDrawing) return;
+                const rect = canvas.getBoundingClientRect();
+                const touch = e.touches[0];
+                scratch(touch.clientX - rect.left, touch.clientY - rect.top);
+                e.preventDefault();
+            }, { passive: false });
+
+            canvas.addEventListener('touchend', () => {
+                isDrawing = false;
+            });
+        }
+
+        // Form Submission to Webhook Make.com
+        document.getElementById('lead-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const email = document.getElementById('form-email').value;
+            const consent = document.getElementById('form-consent').checked;
+
+            if (!consent) {
+                alert("Zgoda na politykę prywatności jest wymagana.");
+                return;
+            }
+
+            // Spinner & Button status transition
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnSpinner = document.getElementById('btn-spinner');
+
+            submitBtn.disabled = true;
+            btnText.classList.add('hidden');
+            btnSpinner.classList.remove('hidden');
+
+            // Format date as DD.MM.YYYY
+            const today = new Date();
+            const day = String(today.getDate()).padStart(2, '0');
+            const month = String(today.getMonth() + 1).padStart(2, '0');
+            const year = today.getFullYear();
+            const formattedDate = `${day}.${month}.${year}`;
+
+            // Webhook payload creation
+            const payload = {
+                date: formattedDate,
+                name: name,
+                phone: phone,
+                email: email
+            };
+
+            // Call to Make.com Webhook with fallback handling
+            fetch('https://hook.eu1.make.com/mayjmj6td28epenoioa8islouchf62b9', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            })
+            .then(response => {
+                showModal();
+                // Custom Event Tracking in FB Pixel
+                if (typeof fbq !== 'undefined') {
+                    fbq('track', 'Lead', {
+                        content_name: 'Naturalny Lifting 3D PRO',
+                        value: 199.00,
+                        currency: 'PLN'
+                    });
+                }
+            })
+            .catch(error => {
+                console.error('Błąd wysyłki webhooka:', error);
+                showModal();
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+                btnText.classList.remove('hidden');
+                btnSpinner.classList.add('hidden');
+                document.getElementById('lead-form').reset();
+            });
+        });
+
+        // Modal triggers
+        function showModal() {
+            document.getElementById('success-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('success-modal').classList.add('hidden');
+        }
+
+        // Initialize functionalities when DOM is ready
+        window.addEventListener('load', () => {
+            startTimer();
+            initScratchCard();
+        });
+
+        // Keep Scratch Card responsive on window resizing
+        window.addEventListener('resize', () => {
+            initScratchCard();
+        });
+    </script>
+</body>
+</html>
